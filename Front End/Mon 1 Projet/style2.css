@@ -1,0 +1,146 @@
+/* ==============================
+   GENERAL
+============================== */
+
+body {
+    background-color: #E8EDF5;
+    margin: 0;
+}
+
+/* ==============================
+   MAIN CONTAINER
+============================== */
+
+.container {
+    width: 450px;
+    height: auto;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #DCD6F7;
+    border-radius: 15px;
+    box-shadow: 15px 15px 15px rgba(35, 55, 90, 0.12);
+}
+
+/* ==============================
+   HEADER
+============================== */
+
+.header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 24px;
+    color: black;
+}
+
+.header p {
+    margin: 10px 0;
+    color: #222;
+    font-size: 18px;
+    font-weight: 600;
+    text-align: center;
+    line-height: 1.5;
+}
+
+/* ==============================
+   USER ICON
+============================== */
+
+.icon {
+    width: 70px;
+    height: 70px;
+    background: #eef2ff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+}
+
+.icon i {
+    font-size: 54px;
+    color: #4f46e5;
+}
+
+/* ==============================
+   INPUT FIELDS
+============================== */
+
+.input-group label {
+    display: block;
+    margin-top: 8px;
+    margin-bottom: 8px;
+    font-size: 16px;
+    color: black;
+    font-weight: 500;
+    text-align: left;
+}
+
+.input-field {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 15px;
+    background-color: #F8F9FC;
+    border: 1px solid #D1D8E5;
+    border-radius: 8px;
+}
+
+.input-field i {
+    color: #4F46E5;
+    font-size: 18px;
+}
+
+.input-field input {
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 14px;
+    color: black;
+}
+
+.input-field input::placeholder {
+    color: #9299A8;
+}
+
+/* ==============================
+   BUTTONS
+============================== */
+
+button {
+    text-align: center;
+    background-color: #4F46E5;
+    width: 450px;
+    font-size: 20px;
+    padding: 10px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+}
+
+/* ==============================
+   LOGIN TEXT
+============================== */
+
+.login-text {
+    text-align: center;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    margin-top: 10px;
+}
+
+/* ==============================
+   FOOTER
+============================== */
+
+.footer {
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
